@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Darajo Modern Academy</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+
+  <style>
+    /* Button hover animation */
+    .btn-hover {
+      transition: all 0.3s ease;
+    }
+    .btn-hover:hover {
+      transform: scale(1.05);
+    }
+    /* Fade in animation */
+    @keyframes fadeInUp {
+      0% { opacity: 0; transform: translateY(30px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    .fade-up {
+      animation: fadeInUp 1s ease forwards;
+    }
+  </style>
+</head>
+<body class="bg-gray-100">
+<!-- Navbar -->
+<header class="bg-[#E6F0FF] shadow-sm fixed w-full top-0 z-50">
+  <div class="max-w-7xl mx-auto flex items-center justify-between px-6 py-3 relative">
+    
+    <!-- Logo -->
+    <div class="flex items-center space-x-2">
+      <img src="https://img.icons8.com/ios-filled/50/000000/graduation-cap.png" 
+           alt="Logo" class="h-10 w-10">
+      <div class="leading-tight">
+        <p class="text-lg font-bold text-blue-900">DARAJO</p>
+        <p class="text-sm font-semibold text-blue-700">MODERN ACADEMY</p>
+      </div>
+    </div>
+
+    <!-- Center Navigation Links (Desktop) -->
+    <nav class="hidden md:flex space-x-8 text-gray-700 font-medium absolute left-1/2 transform -translate-x-1/2">
+      <a href="#about" class="hover:text-blue-600"><i class="fas fa-info-circle mr-1"></i> About Us</a>
+      <a href="#leaders" class="hover:text-blue-600"><i class="fas fa-book-open mr-1"></i> Leaders</a>
+      <a href="#gallery" class="hover:text-blue-600"><i class="fas fa-images mr-2"></i> Gallery</a>
+      <a href="#contact" class="hover:text-blue-600"><i class="fas fa-envelope mr-1"></i> Contact</a>
+    </nav>
+
+    <!-- Right Button (Desktop) -->
+    <a href="#contact" 
+      class="hidden md:inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg shadow-md font-semibold">
+      <i class="fas fa-phone"></i> Contact Us
+    </a>
+
+    <!-- Mobile Menu Button -->
+    <button id="menuBtn" class="md:hidden focus:outline-none">
+      <i class="fas fa-bars text-2xl text-blue-800"></i>
+    </button>
+  </div>
+
+  <!-- Mobile Menu (Slide in from right) -->
+  <div id="mobileMenu" class="fixed top-0 right-0 w-64 h-full bg-[#E6F0FF] shadow-lg transform translate-x-full transition-transform duration-300 ease-in-out z-40">
+    <div class="p-6 space-y-6">
+      
+      <!-- Close Button -->
+      <button id="closeMenu" class="absolute top-4 right-4 text-blue-800 text-2xl">
+        <i class="fas fa-times"></i>
+      </button>
+
+      <!-- Nav Links (MOBILE version – not hidden) -->
+      <nav class="flex flex-col space-y-4 text-gray-700 font-medium mt-10">
+        <a href="#about" class="hover:text-blue-600"><i class="fas fa-info-circle mr-2"></i> About Us</a>
+        <a href="#leaders" class="hover:text-blue-600"><i class="fas fa-book-open mr-2"></i> Leaders</a>
+        <a href="#gallery" class="hover:text-blue-600"><i class="fas fa-images mr-2"></i> Gallery</a>
+        <a href="#contact" class="hover:text-blue-600"><i class="fas fa-envelope mr-2"></i> Contact</a>
+      </nav>
+
+      <!-- Contact Button -->
+      <a href="#contact" 
+        class="block text-center bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg shadow-md font-semibold">
+        <i class="fas fa-phone"></i> Contact Us
+      </a>
+    </div>
+  </div>
+</header>
+
+
+  <!-- Hero Section -->
+  <section class="relative h-screen w-full bg-cover bg-center flex items-center justify-center" 
+    style="background-image: url('./images/IMG-20250825-WA0013.jpg');">
+
+    <!-- Dark overlay -->
+    <div class="absolute inset-0 bg-black bg-opacity-0"></div>
+
+    <!-- Hero Content -->
+    <div class="relative z-10 text-center text-white max-w-3xl mx-auto px-4 fade-up">
+
+      <!-- Small badge -->
+      <span class="bg-yellow-500 text-sm px-4 py-1 rounded-full font-semibold inline-block">
+        🌟 Nurturing Young Minds
+      </span>
+
+      <!-- Main heading -->
+      <h1 class="mt-6 text-4xl md:text-6xl font-extrabold leading-tight">
+        A Place Where Children <span class="text-pink-400">Grow, Learn & Shine</span> 
+      </h1>
+
+      <!-- Subtitle -->
+      <p class="mt-4 text-lg md:text-xl">
+        Providing quality education and care for children from 
+        <span class="font-semibold">Kindergarten to Grade 8</span>.
+      </p>
+
+      <!-- Friendly Parent-Focused Buttons -->
+      <div class="mt-6 flex flex-wrap justify-center gap-4">
+        <a href="#" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg font-semibold shadow-md btn-hover">
+          📅 Schedule a Visit
+        </a>
+        <a href="#" class="bg-pink-500 hover:bg-pink-700 text-white px-6 py-3 rounded-lg font-semibold shadow-md btn-hover">
+          📞 Contact Us
+        </a>
+      </div>
+
+      <!-- Blurred Stat Boxes -->
+      <div class="mt-10 flex flex-wrap justify-center gap-8 font-semibold">
+        <div class="px-6 py-4 rounded-xl bg-white/10 backdrop-blur-md shadow-lg text-center min-w-[140px]">
+          <p class="text-3xl text-white">1000+</p>
+          <p class="text-gray-200">Happy Kids</p>
+        </div>
+        <div class="px-6 py-4 rounded-xl bg-white/10 backdrop-blur-md shadow-lg text-center min-w-[140px]">
+          <p class="text-3xl text-white">15+</p>
+          <p class="text-gray-200">Years of Care</p>
+        </div>
+        <div class="px-6 py-4 rounded-xl bg-white/10 backdrop-blur-md shadow-lg text-center min-w-[140px]">
+          <p class="text-3xl text-white">4.9/5</p>
+          <p class="text-gray-200">Parent Rating</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WhatsApp Button -->
+  <a href="https://wa.me/251915119093" target="_blank"
+
+     class="fixed bottom-6 right-6 bg-green-500 text-white w-14 h-14 flex items-center justify-center rounded-full shadow-lg hover:bg-green-600 transition">
+    <i class="fab fa-whatsapp text-3xl"></i>
+  </a>
+ 
+  
+<!-- Leadership Section Full-width Grid with Taller Cards -->
+<section class="py-16 px-6 bg-white pt-24 container mx-auto" id="leaders">
+  <div class="text-center">
+    <div class="inline-flex items-center bg-yellow-200 text-yellow-800 px-4 py-1 rounded-full text-sm font-semibold mb-4">
+      <i class="fas fa-star mr-2"></i> Our Leadership
+    </div>
+
+    <h2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">
+      Meet Our <span class="text-blue-600">Visionary Leaders</span>
+    </h2>
+
+    <p class="text-gray-600 mb-12">
+      Four passionate educators who turned a dream into Darajo Modern Academy. 
+      Their dedication and vision inspire our students every day.
+    </p>
+
+    <!-- Grid Full Width -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+      <!-- Leader 1 -->
+      <div class="group relative bg-white shadow-lg rounded-xl overflow-hidden w-full">
+        <img src="./images/fathi.jpg" alt="Leader 1" class="w-full h-96 object-cover group-hover:scale-105 transition-transform duration-300">
+        <div class="absolute inset-0 bg-black bg-opacity-60 flex flex-col items-center justify-center opacity-0 group-hover:opacity-100 transition">
+          <div class="flex space-x-4 text-white text-xl">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+          </div>
+        </div>
+        <div class="p-6 text-center">
+          <h3 class="font-bold text-lg text-gray-800">Mr. Fathi Abdi Ahmed</h3>
+        </div>
+      </div>
+
+      <!-- Leader 2 -->
+      <div class="group relative bg-white shadow-lg rounded-xl overflow-hidden w-full">
+        <img src="./images/bader.jpg" alt="Leader 2" class="w-full h-96 object-cover group-hover:scale-105 transition-transform duration-300">
+        <div class="absolute inset-0 bg-black bg-opacity-60 flex flex-col items-center justify-center opacity-0 group-hover:opacity-100 transition">
+          <div class="flex space-x-4 text-white text-xl">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+          </div>
+        </div>
+        <div class="p-6 text-center">
+          <h3 class="font-bold text-lg text-gray-800">Mr. Bader Ahmed</h3>
+        </div>
+      </div>
+
+      <!-- Group Card (Tall, spans 2 rows) -->
+      <div class="group relative bg-white shadow-lg rounded-xl overflow-hidden w-full lg:row-span-2">
+        <img src="./images/founders.jpg" alt="All Leaders" class="w-full h-[700px] object-cover group-hover:scale-105 transition-transform duration-300">
+        <div class="absolute inset-0 bg-black bg-opacity-60 flex flex-col items-center justify-center opacity-0 group-hover:opacity-100 transition">
+          <div class="flex space-x-4 text-white text-xl">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+          </div>
+        </div>
+        <div class="p-6 text-center">
+          <h3 class="font-bold text-lg text-gray-800">Our Founders</h3>
+          <p class="text-blue-600 text-sm font-medium">The Visionary Team</p>
+        </div>
+      </div>
+
+      <!-- Leader 3 -->
+      <div class="group relative bg-white shadow-lg rounded-xl overflow-hidden w-full">
+        <img src="./images/founders.jpg" alt="Leader 3" class="w-full h-96 object-cover group-hover:scale-105 transition-transform duration-300">
+        <div class="absolute inset-0 bg-black bg-opacity-60 flex flex-col items-center justify-center opacity-0 group-hover:opacity-100 transition">
+          <div class="flex space-x-4 text-white text-xl">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+          </div>
+        </div>
+        <div class="p-6 text-center">
+          <h3 class="font-bold text-lg text-gray-800">Mr. Fathi Abdi Ahmed</h3>
+        </div>
+      </div>
+
+      <!-- Leader 4 -->
+      <div class="group relative bg-white shadow-lg rounded-xl overflow-hidden w-full">
+        <img src="./images/man.jpg" alt="Leader 4" class="w-full h-96 object-cover group-hover:scale-105 transition-transform duration-300">
+        <div class="absolute inset-0 bg-black bg-opacity-60 flex flex-col items-center justify-center opacity-0 group-hover:opacity-100 transition">
+          <div class="flex space-x-4 text-white text-xl">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+          </div>
+        </div>
+        <div class="p-6 text-center">
+          <h3 class="font-bold text-lg text-gray-800">Mr. Mohamed Ali</h3>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+  <!-- Section -->
+  <section class="py-16 px-6 text-center">
+    
+      <!-- Small Title with Icon -->
+    <div class="inline-flex items-center bg-green-200 text-green-800 px-4 py-1 rounded-full text-sm font-semibold mb-4">
+      <i class="fas fa-school mr-2"></i> Classes & Grade Levels
+    </div>
+
+    <!-- Main Heading (optional) -->
+    <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-6">
+  Explore Our <span class="text-green-600">Curriculum</span>
+    </h2>
+
+    <p class="mt-4 max-w-2xl mx-auto text-gray-600">
+      From Kindergarten to Grade 8, our comprehensive programs are designed 
+      to nurture each child’s potential at every stage of their educational journey.
+    </p>
+
+    <!-- Cards -->
+    <div class="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-3 max-w-6xl mx-auto">
+      
+      <!-- Kindergarten -->
+      <div class="bg-white rounded-2xl shadow-md border border-pink-200 p-8 hover:shadow-xl transition">
+        <div class="w-16 h-16 mx-auto flex items-center justify-center rounded-full bg-gradient-to-r from-pink-400 to-pink-300 text-white font-bold text-lg">
+          KG
+        </div>
+        <h3 class="mt-6 text-xl font-bold text-gray-800">Kindergarten</h3>
+        <p class="text-blue-600 font-semibold mt-1">Ages 4-5</p>
+        <p class="mt-3 text-gray-600 text-sm">
+          Foundation building through play-based learning, social skills development, 
+          and early literacy introduction.
+        </p>
+      </div>
+
+      <!-- Primary Years -->
+      <div class="bg-white rounded-2xl shadow-md border border-pink-200 p-8 hover:shadow-xl transition">
+        <div class="w-16 h-16 mx-auto flex items-center justify-center rounded-full bg-gradient-to-r from-pink-400 to-green-300 text-white font-bold text-lg">
+          1-2
+        </div>
+        <h3 class="mt-6 text-xl font-bold text-gray-800">Primary Years</h3>
+        <p class="text-blue-600 font-semibold mt-1">Grades 1 &amp; 2</p>
+        <p class="mt-3 text-gray-600 text-sm">
+          Building essential reading, writing, and math skills with hands-on activities 
+          and creative exploration.
+        </p>
+      </div>
+
+      <!-- Elementary -->
+      <div class="bg-white rounded-2xl shadow-md border border-blue-200 p-8 hover:shadow-xl transition">
+        <div class="w-16 h-16 mx-auto flex items-center justify-center rounded-full bg-gradient-to-r from-blue-400 to-blue-600 text-white font-bold text-lg">
+          3-4
+        </div>
+        <h3 class="mt-6 text-xl font-bold text-gray-800">Elementary</h3>
+        <p class="text-blue-500 font-semibold mt-1">Grades 3 &amp; 4</p>
+        <p class="mt-3 text-gray-600 text-sm">
+          Developing critical thinking, research skills, and deeper understanding 
+          across all subject areas.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="py-16 px-6 text-center container mx-auto pt-20" id="about">
+  <!-- Small Title with Icon -->
+<div class="inline-flex items-center bg-blue-200 text-blue-800 px-4 py-1 rounded-full text-sm font-semibold mb-4">
+  <i class="fas fa-school mr-2"></i> About Darajo Modern Academy
+</div>
+
+  <!-- Headline -->
+  <h1 class="text-4xl md:text-5xl font-extrabold mb-6">
+    Where Every  <span class="text-blue-700">Child Shines</span> <span class="text-pink-400">Bright</span>
+  </h1>
+
+  <!-- Paragraph -->
+  <p class="text-gray-700 max-w-2xl mx-auto mb-12">
+    At Darajo Modern Academy, we believe every child is unique and gifted. Our innovative approach to education nurtures creativity, builds confidence, and inspires a lifelong love of learning.
+  </p>
+
+  <!-- Cards -->
+  <div class="grid md:grid-cols-3 gap-8">
+
+    <!-- Card 1 -->
+    <div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-start border border-pink-100 hover:shadow-xl transition">
+      <div class="bg-gradient-to-br from-blue-400 to-blue-300 p-4 rounded-lg mb-4 inline-flex items-center justify-center">
+        <i class="fas fa-lightbulb text-white text-2xl"></i>
+      </div>
+      <h3 class="font-bold text-lg mb-2">Innovative Learning</h3>
+      <p class="text-gray-600 text-sm">
+        Modern teaching methods combined with cutting-edge technology to make learning engaging, interactive, and fun for young minds.
+      </p>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-start border border-pink-100 hover:shadow-xl transition">
+      <div class="bg-gradient-to-br from-pink-400 to-pink-300 p-4 rounded-lg mb-4 inline-flex items-center justify-center">
+        <i class="fas fa-handshake text-white text-2xl"></i>
+      </div>
+      <h3 class="font-bold text-lg mb-2">Personalized Care</h3>
+      <p class="text-gray-600 text-sm">
+        Small class sizes and dedicated teachers ensure each child receives individual attention and support tailored to their unique learning style.
+      </p>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-start border border-green-100 hover:shadow-xl transition">
+      <div class="bg-gradient-to-br from-green-300 to-blue-400 p-4 rounded-lg mb-4 inline-flex items-center justify-center">
+        <i class="fas fa-trophy text-white text-2xl"></i>
+      </div>
+      <h3 class="font-bold text-lg mb-2">Academic Excellence</h3>
+      <p class="text-gray-600 text-sm">
+        Comprehensive curriculum designed to build strong foundations in all subjects while fostering critical thinking and problem-solving skills.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- Gallery Section -->
+<section class="py-16 px-6 bg-gray-50 pt-20" id="gallery">
+  <div class="max-w-7xl mx-auto text-center">
+
+   <!-- Small Title with Icon -->
+    <div class="inline-flex items-center bg-blue-200 text-blue-800 px-4 py-1 rounded-full text-sm font-semibold mb-4">
+      <i class="fas fa-images mr-2"></i> Our Gallery
+    </div>
+
+    <!-- Main Heading -->
+    <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-8">
+      Moments from <span class="text-blue-600">Darajo Modern Academy</span>
+    </h2>
+    <p class="text-gray-600 max-w-2xl mx-auto mb-12">
+      A glimpse into our classrooms, activities, and joyful moments at Darajo Modern Academy.
+    </p>
+
+    <!-- Slider (Mobile) -->
+    <div class="md:hidden flex space-x-4 overflow-x-auto snap-x snap-mandatory scrollbar-hide pb-4">
+      <img src="https://images.unsplash.com/photo-1596464716121-2d8d4bb2b06d" 
+           alt="Gallery 1" class="h-56 w-80 object-cover rounded-xl snap-center flex-shrink-0">
+      <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7" 
+           alt="Gallery 2" class="h-56 w-80 object-cover rounded-xl snap-center flex-shrink-0">
+      <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf" 
+           alt="Gallery 3" class="h-56 w-80 object-cover rounded-xl snap-center flex-shrink-0">
+      <img src="https://images.unsplash.com/photo-1588072432836-e10032774350" 
+           alt="Gallery 4" class="h-56 w-80 object-cover rounded-xl snap-center flex-shrink-0">
+    </div>
+
+    <!-- Grid (Desktop) -->
+    <div class="hidden md:grid grid-cols-6 grid-rows-2 gap-4">
+      
+      <!-- Main big image -->
+      <div class="col-span-3 row-span-2">
+        <img id="main-gallery" 
+             src="./images/bader.jpg" 
+             alt="Main Gallery" 
+             class="w-full h-full object-cover rounded-2xl shadow-lg transition-transform duration-300">
+      </div>
+
+      <!-- Thumbnails with more images -->
+      <div class="col-span-3 grid grid-cols-3 gap-4 overflow-y-auto max-h-[600px] pr-2">
+        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7" class="thumb w-full h-40 object-cover rounded-xl shadow-md cursor-pointer hover:scale-105 transition">
+        <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf" class="thumb w-full h-40 object-cover rounded-xl shadow-md cursor-pointer hover:scale-105 transition">
+        <img src="./images/IMG-20250825-WA0013.jpg" class="thumb w-full h-40 object-cover rounded-xl shadow-md cursor-pointer hover:scale-105 transition">
+        <img src="./images/IMG-20250825-WA0013.jpg" class="thumb w-full h-40 object-cover rounded-xl shadow-md cursor-pointer hover:scale-105 transition">
+        <img src="https://images.unsplash.com/photo-1558021211-6d1403321394" class="thumb w-full h-40 object-cover rounded-xl shadow-md cursor-pointer hover:scale-105 transition">
+        <img src="./images/IMG-20250825-WA0013.jpg" class="thumb w-full h-40 object-cover rounded-xl shadow-md cursor-pointer hover:scale-105 transition">
+        <img src="images/fathi.jpg" class="thumb w-full h-40 object-cover rounded-xl shadow-md cursor-pointer hover:scale-105 transition">
+        <img src="./images/IMG-20250825-WA0013.jpg" class="thumb w-full h-40 object-cover rounded-xl shadow-md cursor-pointer hover:scale-105 transition">
+        <img src="./images/IMG-20250825-WA0013.jpg" class="thumb w-full h-40 object-cover rounded-xl shadow-md cursor-pointer hover:scale-105 transition">
+        
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Section -->
+<section class="py-16 px-6 bg-gray-50">
+  <div class="max-w-7xl mx-auto text-center">
+
+    <!-- Tag -->
+    <span class="inline-block px-4 py-1 text-sm font-medium bg-blue-100 text-blue-700 rounded-full mb-4">
+      🌟 Our Promise
+    </span>
+
+    <!-- Heading -->
+    <h2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">
+      Building a <span class="text-pink-600">Strong Foundation</span> for Every Child
+    </h2>
+
+    <!-- Subheading -->
+    <p class="text-gray-600 max-w-3xl mx-auto mb-12">
+      As a new school, we are dedicated to creating a nurturing environment where children grow 
+      academically, socially, and emotionally with personalized attention and care.
+    </p>
+
+    <!-- Grid of Values -->
+    <div class="grid md:grid-cols-3 gap-6">
+      
+      <!-- Card 1 -->
+      <div class="bg-white rounded-2xl shadow-lg p-6 hover:shadow-2xl transition">
+        <div class="text-purple-600 text-4xl mb-4">📘</div>
+        <h3 class="text-lg font-semibold mb-2">Quality Education</h3>
+        <p class="text-gray-600 text-sm">Modern teaching methods designed for curiosity and deep learning.</p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-white rounded-2xl shadow-lg p-6 hover:shadow-2xl transition">
+        <div class="text-purple-600 text-4xl mb-4">🤝</div>
+        <h3 class="text-lg font-semibold mb-2">Caring Environment</h3>
+        <p class="text-gray-600 text-sm">Every child is valued, supported, and encouraged to thrive.</p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-white rounded-2xl shadow-lg p-6 hover:shadow-2xl transition">
+        <div class="text-purple-600 text-4xl mb-4">🌍</div>
+        <h3 class="text-lg font-semibold mb-2">Future-Ready Skills</h3>
+        <p class="text-gray-600 text-sm">Preparing students with creativity, collaboration, and confidence.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+ <!-- Love from Our Community Section -->
+<section class="py-16 px-6 text-center container mx-auto">
+    
+  <!-- Heading -->
+  <h2 class="text-3xl md:text-4xl font-bold text-gray-800">
+    Love from Our <span class="text-transparent bg-clip-text bg-gradient-to-r from-purple-500 to-pink-500">Community</span>
+  </h2>
+  <p class="text-gray-600 mt-2 max-w-2xl mx-auto">
+    Hear from parents and students who have experienced the Darajo Modern Academy difference
+  </p>
+  
+  <!-- Stats -->
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mt-10">
+    <div class="bg-white rounded-xl shadow p-6 hover:scale-105 transition">
+      <p class="text-3xl font-bold text-purple-600">98%</p>
+      <p class="text-gray-600 text-sm mt-1">Students & Parents Love Our School</p>
+    </div>
+    <div class="bg-white rounded-xl shadow p-6 hover:scale-105 transition">
+      <p class="text-3xl font-bold text-yellow-500 flex justify-center">4.9 
+        <span class="ml-2 text-yellow-400">★★★★★</span>
+      </p>
+      <p class="text-gray-600 text-sm mt-1">Average Rating</p>
+    </div>
+    <div class="bg-white rounded-xl shadow p-6 hover:scale-105 transition">
+      <p class="text-3xl font-bold text-purple-600">1000+</p>
+      <p class="text-gray-600 text-sm mt-1">Happy Students</p>
+    </div>
+    <div class="bg-white rounded-xl shadow p-6 hover:scale-105 transition">
+      <p class="text-3xl font-bold text-purple-600">95%</p>
+      <p class="text-gray-600 text-sm mt-1">Would Recommend</p>
+    </div>
+  </div>
+  
+  <!-- Testimonials -->
+  <div class="grid md:grid-cols-3 gap-6 mt-12">
+    
+    <!-- Testimonial -->
+    <div class="bg-white rounded-xl shadow p-6 text-left hover:scale-105 transition">
+      <div class="flex items-center mb-3">
+        <div class="w-10 h-10 flex items-center justify-center rounded-full bg-blue-100 text-blue-600 font-bold">S</div>
+        <div class="ml-3">
+          <p class="font-semibold">Sarah Johnson</p>
+          <p class="text-sm text-gray-500">Parent - Grade 3</p>
+        </div>
+      </div>
+      <p class="text-yellow-400 mb-2">★★★★★</p>
+      <p class="text-gray-600 italic">"Darajo Modern Academy has helped my child love learning every day! The teachers are amazing and the curriculum is perfectly balanced."</p>
+    </div>
+    
+    <div class="bg-white rounded-xl shadow p-6 text-left hover:scale-105 transition">
+      <div class="flex items-center mb-3">
+        <div class="w-10 h-10 flex items-center justify-center rounded-full bg-pink-100 text-pink-600 font-bold">E</div>
+        <div class="ml-3">
+          <p class="font-semibold">Fatima, Age 9</p>
+          <p class="text-sm text-gray-500">Grade 4 Student</p>
+        </div>
+      </div>
+      <p class="text-yellow-400 mb-2">★★★★★</p>
+      <p class="text-gray-600 italic">"I enjoy all my classes and teachers at Darajo, especially art and science! My friends and I have so much fun learning together."</p>
+    </div>
+    
+    <div class="bg-white rounded-xl shadow p-6 text-left hover:scale-105 transition">
+      <div class="flex items-center mb-3">
+        <div class="w-10 h-10 flex items-center justify-center rounded-full bg-blue-100 text-blue-600 font-bold">M</div>
+        <div class="ml-3">
+          <p class="font-semibold">Mohamed</p>
+          <p class="text-sm text-gray-500">Parent - Grade 6</p>
+        </div>
+      </div>
+      <p class="text-yellow-400 mb-2">★★★★★</p>
+      <p class="text-gray-600 italic">"The school provides a safe, fun, and inspiring environment for all students. Our daughter has grown so much academically and socially."</p>
+    </div>
+    
+    <div class="bg-white rounded-xl shadow p-6 text-left hover:scale-105 transition">
+      <div class="flex items-center mb-3">
+        <div class="w-10 h-10 flex items-center justify-center rounded-full bg-pink-100 text-pink-600 font-bold">L</div>
+        <div class="ml-3">
+          <p class="font-semibold">Linda, Age 11</p>
+          <p class="text-sm text-gray-500">Grade 6 Student</p>
+        </div>
+      </div>
+      <p class="text-yellow-400 mb-2">★★★★★</p>
+      <p class="text-gray-600 italic">"The teachers here really care about us and make learning exciting. I love the technology classes and our school playground!"</p>
+    </div>
+    
+    <div class="bg-white rounded-xl shadow p-6 text-left hover:scale-105 transition">
+      <div class="flex items-center mb-3">
+        <div class="w-10 h-10 flex items-center justify-center rounded-full bg-blue-100 text-blue-600 font-bold">R</div>
+        <div class="ml-3">
+          <p class="font-semibold">Rahma </p>
+          <p class="text-sm text-gray-500">Parent - Kindergarten</p>
+        </div>
+      </div>
+      <p class="text-yellow-400 mb-2">★★★★★</p>
+      <p class="text-gray-600 italic">"From day one, my child felt welcomed and excited to come to school. The nurturing environment has made all the difference."</p>
+    </div>
+    
+    <div class="bg-white rounded-xl shadow p-6 text-left hover:scale-105 transition">
+      <div class="flex items-center mb-3">
+        <div class="w-10 h-10 flex items-center justify-center rounded-full bg-pink-100 text-pink-600 font-bold">A</div>
+        <div class="ml-3">
+          <p class="font-semibold">Ardo, Age 7</p>
+          <p class="text-sm text-gray-500">Grade 2 Student</p>
+        </div>
+      </div>
+      <p class="text-yellow-400 mb-2">★★★★★</p>
+      <p class="text-gray-600 italic">"I love reading time and math games at school! My teacher always helps me when I need it, and I have the best friends ever."</p>
+    </div>
+    
+  </div>
+</section>
+
+
+<!-- Contact Section -->
+<section class="py-16 px-6 container mx-auto pt-24" id="contact">
+  
+  <!-- Heading -->
+  <div class="text-center mb-12">
+    <h2 class="text-3xl md:text-4xl font-bold text-gray-800">
+      Contact <span class="text-transparent bg-clip-text bg-gradient-to-r from-purple-500 to-pink-500">Darajo Modern Academy</span>
+    </h2>
+    <p class="text-gray-600 mt-2 max-w-2xl mx-auto">
+      We'd love to hear from you! Get in touch to learn more about our programs, schedule a visit, or ask any questions about your child's educational journey.
+    </p>
+  </div>
+  
+  <!-- Grid Layout -->
+  <div class="grid md:grid-cols-2 gap-8">
+    
+    <!-- Contact Form -->
+    <div class="bg-white shadow rounded-2xl p-6">
+      <h3 class="text-lg font-semibold mb-4">Send us a Message</h3>
+      <form action="#" method="POST" class="space-y-4">
+        
+        <!-- Full Name / Email -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <input type="text" placeholder="Your full name" required
+            class="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-purple-400 outline-none">
+          <input type="email" placeholder="your.email@example.com" required
+            class="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-purple-400 outline-none">
+        </div>
+        
+        <!-- Phone -->
+        <input type="tel" placeholder="(555) 123-4567"
+          class="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-purple-400 outline-none">
+        
+        <!-- Message -->
+        <textarea placeholder="Tell us about your child's needs, questions about enrollment, or any other inquiries..." rows="4" required
+          class="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-purple-400 outline-none"></textarea>
+        
+        <!-- Button -->
+        <button type="submit"
+          class="w-full py-3 rounded-lg text-white font-medium bg-gradient-to-r from-blue-500 to-pink-500 hover:opacity-90 transition">
+          <i class="fas fa-paper-plane mr-2"></i> Send Message
+        </button>
+      </form>
+    </div>
+    
+    <!-- School Info -->
+    <div class="bg-white shadow rounded-2xl p-6">
+      <h3 class="text-lg font-semibold mb-4">School Information</h3>
+      <ul class="space-y-4 text-left">
+        <li class="flex items-start">
+          <span class="w-8 h-8 flex items-center justify-center rounded-full bg-blue-100 text-blue-600 mr-3">
+            <i class="fas fa-map-marker-alt"></i>
+          </span>
+          <p>Around Jigjiga University<br></p>
+        </li>
+        
+        <li class="flex items-start">
+          <span class="w-8 h-8 flex items-center justify-center rounded-full bg-pink-100 text-pink-600 mr-3">
+            <i class="fas fa-phone"></i>
+          </span>
+          <p>+251915119093 / +251915101208 / +251915065247</p>
+        </li>
+        
+        <li class="flex items-start">
+          <span class="w-8 h-8 flex items-center justify-center rounded-full bg-purple-100 text-purple-600 mr-3">
+            <i class="fas fa-envelope"></i>
+          </span>
+          <p>info@darajomodernacademy.edu</p>
+        </li>
+        
+        <li class="flex items-start">
+          <span class="w-8 h-8 flex items-center justify-center rounded-full bg-green-100 text-green-600 mr-3">
+            <i class="fas fa-clock"></i>
+          </span>
+          <p>Monday - Friday: 8:00 AM - 3:30 PM</p>
+        </li>
+      </ul>
+    </div>
+    
+  </div>
+  
+  <!-- Map -->
+  <div class="mt-12">
+    <h3 class="text-lg font-semibold mb-4">Find Us</h3>
+    <div class="w-full h-80 rounded-2xl shadow overflow-hidden">
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3021.94100139147!2d-73.98715548459392!3d40.74881727932716!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259af18d3e4b1%3A0xb0d9b0f92e52c2a0!2sEmpire%20State%20Building!5e0!3m2!1sen!2sus!4v1615470246425!5m2!1sen!2sus" 
+        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+  </div>
+  
+</section>
+
+<!-- Footer Section -->
+<footer class="bg-gray-900 text-gray-300 pt-12 pb-6">
+  <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-8">
+    
+    <!-- Logo & About -->
+    <div>
+      <!-- Logo -->
+    <div class="flex items-center space-x-2 pb-4">
+      <img src="https://img.icons8.com/ios-filled/50/ffffff/graduation-cap.png" 
+          alt="Logo" class="h-10 w-10">
+      <div class="leading-tight">
+        <p class="text-lg font-bold text-white">DARAJO</p>
+        <p class="text-sm font-semibold text-gray-300">MODERN ACADEMY</p>
+      </div>
+    </div>
+
+      <p class="text-sm leading-relaxed">
+        Nurturing young minds from Kindergarten to Grade 8 through innovative learning, personalized care, 
+        and academic excellence. Building tomorrow's leaders today.
+      </p>
+      <!-- Social Icons -->
+      <div class="flex space-x-4 mt-4">
+        <a href="#" class="text-blue-500 hover:text-white"><i class="fab fa-facebook fa-lg"></i></a>
+        <a href="#" class="text-sky-400 hover:text-white"><i class="fab fa-twitter fa-lg"></i></a>
+        <a href="#" class="text-blue-600 hover:text-white"><i class="fab fa-instagram fa-lg"></i></a>
+        <a href="#" class="text-red-500 hover:text-white"><i class="fab fa-youtube fa-lg"></i></a>
+      </div>
+    </div>
+
+    <!-- Quick Links -->
+    <div>
+      <h3 class="text-white font-semibold mb-4">Quick Links</h3>
+      <ul class="space-y-2">
+        <li><a href="#" class="hover:text-white">About Us</a></li>
+        <li><a href="#" class="hover:text-white">Classes & Grades</a></li>
+        <li><a href="#" class="hover:text-white">Gallery</a></li>
+        <li><a href="#" class="hover:text-white">Testimonials</a></li>
+        <li><a href="#" class="hover:text-white">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact Info -->
+    <div>
+      <h3 class="text-white font-semibold mb-4">Contact Info</h3>
+      <ul class="space-y-3 text-sm">
+        <li class="flex items-center space-x-2">
+          <i class="fa-solid fa-location-dot text-blue-600"></i>
+          <span>Around Jigjiga University</span>
+        </li>
+        <li class="flex items-center space-x-2">
+          <i class="fa-solid fa-phone text-blue-600"></i>
+          <span>+251915119093</span>
+        </li>
+        <li class="flex items-center space-x-2">
+          <i class="fa-solid fa-envelope text-blue-600"></i>
+          <span>info@darajomodernaacademy.edu</span>
+        </li>
+        <li class="flex items-center space-x-2">
+          <i class="fa-solid fa-clock text-blue-00"></i>
+          <span>Mon-Fri: 8:00 AM - 3:30 PM</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Bottom Bar -->
+  <div class="border-t border-gray-700 mt-10 pt-6 flex flex-col md:flex-row justify-between items-center text-sm text-gray-400 px-6">
+    <p>© 2024 Darajo Modern Academy. All rights reserved. Built with <span class="text-red-500">♥</span> by Amira</p>
+    <div class="flex space-x-6 mt-4 md:mt-0">
+      <a href="#" class="hover:text-white">Privacy Policy</a>
+      <a href="#" class="hover:text-white">Terms of Service</a>
+      <a href="#" class="hover:text-white">Admissions</a>
+    </div>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>
